@@ -2,7 +2,7 @@
 
 A minimal futuristic olive-green task/reminder app built with React + Vite.
 
-#LIVE DEMO - https://app-name-taski.vercel.app/
+# LIVE DEMO - https://app-name-taski.vercel.app/
 
 ## Run in VS Code
 
